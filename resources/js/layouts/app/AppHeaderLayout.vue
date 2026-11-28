@@ -1,15 +1,11 @@
-<script setup lang="ts">
-  import type { BreadcrumbItem } from '@/types';
+<script setup>
+  
 
-  type Props = {
-    breadcrumbs?: BreadcrumbItem[];
-  };
 
-  withDefaults(defineProps<Props>(), {
-    breadcrumbs: () => [],
-  });
 </script>
 
 <template>
+  
   <slot />
+
 </template>

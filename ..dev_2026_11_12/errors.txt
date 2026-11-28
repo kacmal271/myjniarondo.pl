@@ -1,0 +1,17 @@
+myjniarondo.pl ..dev errors
+
+###############################################################################
+
+# tempnam()
+
+problem: error 500 when loading the application from Windows -> WSL
+
+	the error is: "tempnam(): file created in the system's temporary directory"
+
+	it is a Symfony error
+
+solution:
+
+	cd ~
+	
+	chmod -R 0775 htdocs/

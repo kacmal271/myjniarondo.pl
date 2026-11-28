@@ -1,0 +1,84 @@
+myjniarondo.pl ..dev todo
+
+###############################################################################
+
+# environment
+
+ps: wsl -d Debian
+
+mozilla (full page screenshots)
+
+mozilla: chatgpt
+
+mozilla: localhost/myjniarondo.pl/public/
+
+D:\_my\study\_it\_webtech\technology\laravel
+
+D:\_my\study\_it\_webtech\technology\wsl
+
+D:\_my\study\_it\git\_how_to
+
+D:\_my\shortcut\inkscape
+
+[Ctrl] + [F1]: Z:\home\kacmal\htdocs\public_html\myjniarondo.pl\..dev
+
+###############################################################################
+
+# todo
+
+[+] 01. laravel installation (install_laravel.php)
+
+[+] 02. configure laravel app
+
+[+] 03. git: .gitignore, git commands into -> github git (from wsl)
+
+[+] 04. excalidraw: flowcharts, wireframes, scatterplot, links to your project
+
+[+] 05. juxtopposed guide
+
+[+] 06. design a logo
+
+[+] 07. email: pawel.malicki@onet.eu
+
+[-] 08. podstrona uslug
+
+	featured services
+	
+		polerowanie lakieru (pakiet)
+		mycie podwozia (usluga)
+		przygotowywanie auta do sprzedazy (pakiet)
+		itd
+	
+	ceny ze wzgledu na rozmiar pojazdu
+	
+	pakiety uslug
+	
+		mycie kompleksowe: mycie zewnetrzne + mycie wewnetrzne
+		mycie wewnetrzne: odkurzanie, mycie plastokow, mycie szyb
+		
+	[-] pakiet z uslug opcjonalnych
+		
+		przygotowywanie auta do sprzedazy: pakiet sklada sie z uslug opcjonalnych
+	
+	zdjecia ze wzgledu na: usluga x rozmiar
+	
+[-] 09. update database model
+
+	tabela: sizes
+	
+		rozmiary pojazdow --- odnosi sie do ---> typu karoserii
+		
+	tabela: services
+		
+		isFeatured
+	
+	tabela: packages (m-m)
+	
+		isFeatured
+
+[-] 10. myjnia_od_boku.jpg
+
+	gimp: remove the background (bezier curve + blur)
+	gimp: remove grafitti (healing tool)
+	gimp: remove green bottle (healing tool)
+	gimp: remove RV poster (healing tool)

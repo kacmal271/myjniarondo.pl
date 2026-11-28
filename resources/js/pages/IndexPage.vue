@@ -1,9 +1,11 @@
-<script setup lang="ts">
+<script setup>
+
+  const props = defineProps(['business']);
+
 </script>
 
 <template>
-  <main>
-    <h1>Hello World!</h1>
-    <p>My business card website is working.</p>
-  </main>
+
+  <h1>{{ business.id }}</h1>  
+
 </template>

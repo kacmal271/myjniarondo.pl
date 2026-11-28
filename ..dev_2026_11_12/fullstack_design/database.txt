@@ -1,0 +1,186 @@
+database
+
+(wizytowka) businesses
+────────────────────────
+id : laravel-id
+name : varchar(255) not null
+slug : varchar(255) not null
+slogan : varchar(255) not null
+email : varchar(255) not null
+phone : varchar(12) not null
+street : varchar(255) not null
+city : varchar(255) not null
+postal_code : varchar(6) not null
+latitude : float(10,6)
+longitude : float(10,6) 
+created_at : laravel
+updated_at : laravel
+
+(wizytowka) services
+────────────────────────
+id : laravel-id
+business_id : foreignIdFor(Business) not null
+	business (1) --- services (m)
+service_category_id : foreignIdFor(ServiceCategory) not null
+	category (1) --- services (m)
+name : varchar(255) not null
+description : TEXT not null
+slug : varchar(255) not null
+sort_order : UNSIGNED SMALL INTEGER not null
+created_at : laravel
+updated_at : laravel
+
+(crud) service_categories
+────────────────────────
+id : laravel-id
+name : varchar(255) not null
+sort_order : UNSIGNED SMALL INTEGER not null
+created_at : laravel
+updated_at : laravel
+
+(crud) users
+────────────────────────
+id : laravel-id
+fname : varchar(255) not null
+lname : varchar(255) nullable
+email : varchar(255) nullable
+phone : varchar(12) nullable
+hash : varchar(384) not null
+created_at : laravel
+updated_at : laravel
+
+(crud) roles
+────────────────────────
+code : smallIncrements not null
+name : varchar(255) not null
+created_at : laravel
+updated_at : laravel
+
+(crud) roles_users
+────────────────────────
+id : laravel-id
+role_code : foreignIdFor(Role) not null
+	roles (m) --- users (m)
+user_id : foreignIdFor(User) not null
+	users (m) --- roles (m)
+name : enum('user', 'employee', 'admin', 'boss') not null
+created_at : laravel
+updated_at : laravel
+
+(crud) user_settings
+────────────────────────
+id : laravel-id
+user_id : foreignIdFor(User) not null
+	user (1) --- user_setting (1)
+selectedTheme : enum('light', 'dark', 'pastel') default('light') not null
+created_at : laravel
+updated_at : laravel
+
+(crud) posts
+────────────────────────
+id : laravel-id
+user_id : foreignIdFor(User) not null
+	user (1) --- posts (m)
+title : varchar(255) not null
+subtitle : TEXT nullable
+body : MEDIUMTEXT nullable
+created_at : laravel
+updated_at : laravel
+
+(crud) photos
+────────────────────────
+id : laravel-id
+post_id : foreignIdFor(Post) not null
+	post (1) --- photos (m)
+model_id : foreignIdFor(Model) not null
+	model (1) --- photos (m)
+service_id : foreignIdFor(Service) not null
+	service (1) --- photos (m)
+sort_order : UNSIGNED INTEGER not null
+isServiceDone : BIT not null [is service done on the photo]
+caption : varchar(255) nullable
+created_at : laravel
+updated_at : laravel
+
+(crud) makes
+────────────────────────
+id : laravel-id
+name : varchar(255) not null [octavia, bmw, volkswagen]
+created_at : laravel
+updated_at : laravel
+
+(crud) models
+────────────────────────
+id : laravel-id
+make_id : foreignIdFor(Make) not null
+	make (1) --- models (m)
+name varchar(255) not null [skala, x1, golf, etc, not too specific]
+created_at : laravel
+updated_at : laravel
+
+(crud) car_bodies_models
+────────────────────────
+id laravel id
+car_body_id : foreignIdFor(CarBody) not null
+	car_bodies (m) --- models (m)
+model_id : foreignIdFor(Model) not null
+	models (m) --- car_bodies (m)
+created_at : laravel
+updated_at : laravel
+
+(crud) car_bodies
+────────────────────────
+id : laravel-id
+name : varchar(255) not null
+created_at : laravel
+updated_at : laravel
+
+(crud) prices (pivot: car_bodies --- services)
+────────────────────────
+id : laravel-id
+car_body_id : foreignIdFor(CarBody) not null
+	car_bodies (m) --- services (m)
+service_id : foreignIdFor(Service) not null
+	services (m) --- car_bodies (m)
+price : UNSIGNED INTEGER not null
+
+completion_time : varchar(255) nullable
+completion_time_low	: integer nullable
+completion_time_high : integer nullable
+
+	minutes are the smallest window interval
+	pranie_foteli_materialowych	completion_time("Na następny dzień") => vue("Czas operacji: Na następny dzień")
+	pranie_foteli_materialowych	completion_time(null) => vue("Czas operacji: {{completion_time_low}} - {{completion_time_high}}")
+	pranie_foteli_materialowych	completion_time_low(null) => vue("Czas operacji: do {{completion_time_high}}")
+	pranie_foteli_materialowych	completion_time_high(null) => vue("Czas operacji: od {{completion_time_low}}")
+	pranie_foteli_materialowych	completion_time_low(null) && completion_time_high(null) => vue("")
+
+created_at : laravel
+updated_at : laravel
+
+(crud) services
+────────────────────────
+id : laravel-id
+name : varchar(255) not null
+description : TEXT nullable
+created_at : laravel
+updated_at : laravel
+
+(vue) quote_requests
+────────────────────────
+id : laravel id
+name : varchar(255) not null
+services : JSON not null
+price_low : UNSIGNED INTEGER not null
+price_high : UNSIGNED INTEGER not null
+phone : varchar(12) not null
+message : TEXT not null
+created_at: laravel
+updated_at: laravel
+
+(arduino) cameras
+────────────────────────
+id : laravel-id
+state : enum('active', 'waiting', 'free', 'lost') not null
+created_at : laravel
+updated_at : laravel

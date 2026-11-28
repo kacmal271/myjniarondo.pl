@@ -1,0 +1,142 @@
+filestructure
+
+myjniarondo.pl/
+	
+		app/
+		
+				Http/
+				
+						Controllers/
+						
+								(wizytowka) BusinessController.php
+								(wizytowka) ServiceController.php
+								(vue) QuoteRequestController.php
+							
+						Requests/
+						
+								(vue) QuoteRequestRequest.php
+							
+						Models/
+						
+								(wizytowka) Business.php
+								(wizytowka) Service.php
+								(vue) QuoteRequest.php
+						
+						Services/
+						
+						Helper/
+						
+								QuoteRequest/
+						
+										(vue) StoreQuoteRequest.php
+		
+		database/
+		
+		migrations/
+		
+				(wizytowka) ...create_businesses_table.php
+				(wizytowka) ...create_services_table.php
+				(vue) ...create_quote_requests_table.php
+				
+		seeders/
+		
+				DatabaseSeeder.php
+		
+		resources/
+		
+				js/
+				
+						app.js
+						
+						services/
+						
+								(wizytowka) businessApi.js
+
+										// businessApi.js
+
+										export async function getBusiness() {
+												const response = await axios.get('/api/business');
+
+												return response.data;
+										}
+										
+										const business = await getBusiness();
+
+								(vue) quoteRequestApi.js
+							
+						components/
+							
+						pages/
+
+								(wizytowka) IndexPage.vue
+								
+										<LogoCard />
+								
+										<NavigationHeader />
+
+										<HelloCard />
+
+										<CallButton /> <ServicesButton />
+
+										<WeAreReady />
+										
+								(wizytowka) ServicesPage.vue
+								
+										<ServicesSection />
+
+								(wizytowka) ContactPage.vue
+
+										<script setup>
+										
+											import PhoneCard from '@/components/PhoneCard.vue'
+											...
+										
+										</script>
+
+										<template>
+										
+											<section>
+												
+												Zapraszamy do Kontaktu
+												[small font] UMÓW WIZYTĘ LUB
+												[small font] ZAPYTAJ O WYCENĘ
+												
+												<PhoneCard />
+												
+												<ContactCard />
+												
+												<AddressCard />
+												
+												<HoursCard />
+												
+												<BusinessMap />
+												
+											</section>
+
+										</template>
+
+								(wizytowka) AboutPage.vue
+								
+										<PartnersSection />
+										<AcknowledgementsSection />
+								
+								(vue) QuoteRequestPage.vue
+												
+										<QuoteRequestForm />
+										
+						layouts/
+						
+								AppLayout.vue
+							
+						router/
+						
+								index.js
+						
+				css/
+				
+						app.css
+				
+		routes/
+			
+				web.php
+				api.php

@@ -1,0 +1,30 @@
+routes and views
+
+routes: Laravel router
+views: Vue + Tailwind
+
+/ GET
+Primary CTA (Call To Action): [CONTACT US] button
+myjniarondo.pl/resources/js/pages/IndexPage.vue
+
+/contact GET
+Get contact info
+myjniarondo.pl/resources/js/components/ContactPage.vue
+
+/services GET
+Index services
+myjniarondo.pl/resources/js/components/ServicesPage.vue
+
+/about GET
+Get the links to business partners for SEO
+myjniarondo.pl/resources/js/components/AboutPage.vue
+
+(vue)
+
+/quote-request GET
+Get quote form
+myjniarondo.pl/resources/js/components/QuoteForm.vue
+
+/quote-request POST
+Submit quote form
+myjniarondo.pl/app/Http/Controllers/QuoteRequestController.php
