@@ -17,22 +17,6 @@ class PriceSeeder extends Seeder
     // ZEWNETRZNE
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
-      'service_id' => Service::where('slug', '=', 'zewnetrzne')->first(),
-      
-      'price' => 60,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
       'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
       'service_id' => Service::where('slug', '=', 'zewnetrzne')->first(),
       
@@ -52,7 +36,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
       'service_id' => Service::where('slug', '=', 'zewnetrzne')->first(),
       
-      'price' => 80,
+      'price' => 75,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -68,6 +52,22 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
       'service_id' => Service::where('slug', '=', 'zewnetrzne')->first(),
       
+      'price' => 80,
+      'price_low' => null,
+      'price_high' => null,
+      'price_tag' => null,
+      
+      'time' => null,
+      'time_low' => null,
+      'time_high' => null,
+      'time_tag' => null,
+
+    ]);
+
+    DB::table('prices')->insert([
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan')->first(),
+      'service_id' => Service::where('slug', '=', 'zewnetrzne')->first(),
+      
       'price' => 90,
       'price_low' => null,
       'price_high' => null,
@@ -81,7 +81,7 @@ class PriceSeeder extends Seeder
     ]);
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'van')->first(),
       'service_id' => Service::where('slug', '=', 'zewnetrzne')->first(),
       
       'price' => 100,
@@ -115,31 +115,15 @@ class PriceSeeder extends Seeder
     // PODWOZIE
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
-      'service_id' => Service::where('slug', '=', 'podwozie')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
       'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
       'service_id' => Service::where('slug', '=', 'podwozie')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
       
-      'time' => null,
+      'time' => 30,
       'time_low' => null,
       'time_high' => null,
       'time_tag' => null,
@@ -150,7 +134,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
       'service_id' => Service::where('slug', '=', 'podwozie')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -166,7 +150,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
       'service_id' => Service::where('slug', '=', 'podwozie')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -179,10 +163,26 @@ class PriceSeeder extends Seeder
     ]);
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan')->first(),
       'service_id' => Service::where('slug', '=', 'podwozie')->first(),
       
-      'price' => null,
+      'price' => 50,
+      'price_low' => null,
+      'price_high' => null,
+      'price_tag' => null,
+      
+      'time' => null,
+      'time_low' => null,
+      'time_high' => null,
+      'time_tag' => null,
+
+    ]);
+
+    DB::table('prices')->insert([
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'van')->first(),
+      'service_id' => Service::where('slug', '=', 'podwozie')->first(),
+      
+      'price' => 50,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -198,7 +198,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'bus / kamper (do 3,5 ton)')->first(),
       'service_id' => Service::where('slug', '=', 'podwozie')->first(),
       
-      'price' => null,
+      'price' => 50,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -216,7 +216,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => null,
       'service_id' => Service::where('slug', '=', 'felgi')->first(),
       
-      'price' => 10,
+      'price' => 20,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -231,26 +231,10 @@ class PriceSeeder extends Seeder
     // ODKURZANIE
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
-      'service_id' => Service::where('slug', '=', 'odkurzanie')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
       'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
       'service_id' => Service::where('slug', '=', 'odkurzanie')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -266,7 +250,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
       'service_id' => Service::where('slug', '=', 'odkurzanie')->first(),
       
-      'price' => null,
+      'price' => 60,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -282,7 +266,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
       'service_id' => Service::where('slug', '=', 'odkurzanie')->first(),
       
-      'price' => null,
+      'price' => 60,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -295,10 +279,26 @@ class PriceSeeder extends Seeder
     ]);
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan')->first(),
       'service_id' => Service::where('slug', '=', 'odkurzanie')->first(),
       
-      'price' => null,
+      'price' => 70,
+      'price_low' => null,
+      'price_high' => null,
+      'price_tag' => null,
+      
+      'time' => null,
+      'time_low' => null,
+      'time_high' => null,
+      'time_tag' => null,
+
+    ]);
+
+    DB::table('prices')->insert([
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'van')->first(),
+      'service_id' => Service::where('slug', '=', 'odkurzanie')->first(),
+      
+      'price' => 80,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -314,7 +314,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'bus / kamper (do 3,5 ton)')->first(),
       'service_id' => Service::where('slug', '=', 'odkurzanie')->first(),
       
-      'price' => null,
+      'price' => 80,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -329,26 +329,10 @@ class PriceSeeder extends Seeder
     // SZYBY
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
-      'service_id' => Service::where('slug', '=', 'szyby')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
       'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
       'service_id' => Service::where('slug', '=', 'szyby')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -364,7 +348,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
       'service_id' => Service::where('slug', '=', 'szyby')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -380,7 +364,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
       'service_id' => Service::where('slug', '=', 'szyby')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -393,10 +377,26 @@ class PriceSeeder extends Seeder
     ]);
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan')->first(),
       'service_id' => Service::where('slug', '=', 'szyby')->first(),
       
-      'price' => null,
+      'price' => 50,
+      'price_low' => null,
+      'price_high' => null,
+      'price_tag' => null,
+      
+      'time' => null,
+      'time_low' => null,
+      'time_high' => null,
+      'time_tag' => null,
+
+    ]);
+
+    DB::table('prices')->insert([
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'van')->first(),
+      'service_id' => Service::where('slug', '=', 'szyby')->first(),
+      
+      'price' => 60,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -427,26 +427,10 @@ class PriceSeeder extends Seeder
     // PLASTIKI
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
-      'service_id' => Service::where('slug', '=', 'plastiki')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
       'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
       'service_id' => Service::where('slug', '=', 'plastiki')->first(),
       
-      'price' => null,
+      'price' => 20,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -462,7 +446,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
       'service_id' => Service::where('slug', '=', 'plastiki')->first(),
       
-      'price' => null,
+      'price' => 20,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -478,7 +462,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
       'service_id' => Service::where('slug', '=', 'plastiki')->first(),
       
-      'price' => null,
+      'price' => 30,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -491,10 +475,26 @@ class PriceSeeder extends Seeder
     ]);
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan')->first(),
       'service_id' => Service::where('slug', '=', 'plastiki')->first(),
       
-      'price' => null,
+      'price' => 30,
+      'price_low' => null,
+      'price_high' => null,
+      'price_tag' => null,
+      
+      'time' => null,
+      'time_low' => null,
+      'time_high' => null,
+      'time_tag' => null,
+
+    ]);
+
+    DB::table('prices')->insert([
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'van')->first(),
+      'service_id' => Service::where('slug', '=', 'plastiki')->first(),
+      
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -510,7 +510,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'bus / kamper (do 3,5 ton)')->first(),
       'service_id' => Service::where('slug', '=', 'plastiki')->first(),
       
-      'price' => null,
+      'price' => 40,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -561,90 +561,10 @@ class PriceSeeder extends Seeder
     // PLASTIKI ZEWNETRZNE
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
+      'vehicle_size_id' => null,
       'service_id' => Service::where('slug', '=', 'plastiki_zewnetrzne')->first(),
       
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
-      'service_id' => Service::where('slug', '=', 'plastiki_zewnetrzne')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
-      'service_id' => Service::where('slug', '=', 'plastiki_zewnetrzne')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
-      'service_id' => Service::where('slug', '=', 'plastiki_zewnetrzne')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
-      'service_id' => Service::where('slug', '=', 'plastiki_zewnetrzne')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'bus / kamper (do 3,5 ton)')->first(),
-      'service_id' => Service::where('slug', '=', 'plastiki_zewnetrzne')->first(),
-      
-      'price' => null,
+      'price' => 30,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -659,26 +579,10 @@ class PriceSeeder extends Seeder
     // TWARDY WOSK
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
-      'service_id' => Service::where('slug', '=', 'twardy_wosk')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
       'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
       'service_id' => Service::where('slug', '=', 'twardy_wosk')->first(),
       
-      'price' => null,
+      'price' => 200,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -694,7 +598,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
       'service_id' => Service::where('slug', '=', 'twardy_wosk')->first(),
       
-      'price' => null,
+      'price' => 250,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -710,7 +614,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
       'service_id' => Service::where('slug', '=', 'twardy_wosk')->first(),
       
-      'price' => null,
+      'price' => 250,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -723,10 +627,26 @@ class PriceSeeder extends Seeder
     ]);
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan')->first(),
       'service_id' => Service::where('slug', '=', 'twardy_wosk')->first(),
       
-      'price' => null,
+      'price' => 350,
+      'price_low' => null,
+      'price_high' => null,
+      'price_tag' => null,
+      
+      'time' => null,
+      'time_low' => null,
+      'time_high' => null,
+      'time_tag' => null,
+
+    ]);
+
+    DB::table('prices')->insert([
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'van')->first(),
+      'service_id' => Service::where('slug', '=', 'twardy_wosk')->first(),
+      
+      'price' => 400,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -757,26 +677,10 @@ class PriceSeeder extends Seeder
     // POLEROWANIE
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'mikro')->first(),
-      'service_id' => Service::where('slug', '=', 'polerowanie')->first(),
-      
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    DB::table('prices')->insert([
       'vehicle_size_id' => VehicleSize::where('description', '=', 'mały')->first(),
       'service_id' => Service::where('slug', '=', 'polerowanie')->first(),
       
-      'price' => null,
+      'price' => 400,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -792,7 +696,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'średni')->first(),
       'service_id' => Service::where('slug', '=', 'polerowanie')->first(),
       
-      'price' => null,
+      'price' => 400,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -808,7 +712,7 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => VehicleSize::where('description', '=', 'duży')->first(),
       'service_id' => Service::where('slug', '=', 'polerowanie')->first(),
       
-      'price' => null,
+      'price' => 500,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -821,10 +725,26 @@ class PriceSeeder extends Seeder
     ]);
 
     DB::table('prices')->insert([
-      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan / pickup')->first(),
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'minivan')->first(),
       'service_id' => Service::where('slug', '=', 'polerowanie')->first(),
       
-      'price' => null,
+      'price' => 600,
+      'price_low' => null,
+      'price_high' => null,
+      'price_tag' => null,
+      
+      'time' => null,
+      'time_low' => null,
+      'time_high' => null,
+      'time_tag' => null,
+
+    ]);
+
+    DB::table('prices')->insert([
+      'vehicle_size_id' => VehicleSize::where('description', '=', 'van')->first(),
+      'service_id' => Service::where('slug', '=', 'polerowanie')->first(),
+      
+      'price' => 700,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
@@ -858,24 +778,6 @@ class PriceSeeder extends Seeder
       'vehicle_size_id' => null,
       'service_id' => Service::where('slug', '=', 'naklejki')->first(),
       
-      'price' => null,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    // IMPREGNACJA SKOR
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => null,
-      'service_id' => Service::where('slug', '=', 'impregnacja_skor')->first(),
-      
       'price' => 100,
       'price_low' => null,
       'price_high' => null,
@@ -895,42 +797,6 @@ class PriceSeeder extends Seeder
       'service_id' => Service::where('slug', '=', 'impregnacja_skor')->first(),
       
       'price' => 100,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    // IMPREGNACJA SKOR
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => null,
-      'service_id' => Service::where('slug', '=', 'impregnacja_skor')->first(),
-      
-      'price' => 100,
-      'price_low' => null,
-      'price_high' => null,
-      'price_tag' => null,
-      
-      'time' => null,
-      'time_low' => null,
-      'time_high' => null,
-      'time_tag' => null,
-
-    ]);
-
-    // ZAPACH
-
-    DB::table('prices')->insert([
-      'vehicle_size_id' => null,
-      'service_id' => Service::where('slug', '=', 'zapach')->first(),
-      
-      'price' => null,
       'price_low' => null,
       'price_high' => null,
       'price_tag' => null,
