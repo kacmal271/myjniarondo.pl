@@ -24,6 +24,9 @@ return new class extends Migration
         ->constrained()
         ->cascadeOnDelete();
       
+      $table->boolen('is_price_fixed')
+        ->nullable(false);
+
       $table->string('name', 255)
         ->nullable(false);
       

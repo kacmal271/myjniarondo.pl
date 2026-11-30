@@ -16,7 +16,32 @@ class PackageServiceSeeder extends Seeder
    */
   public function run(): void
   {
-    // komplet
+    // MYCIE WEWNETRZNE
+
+    DB::table('packages_services')->insert([
+
+      'package_id' => Package::where('slug', '=', 'srodek')->first()->id,
+      'service_id' => Service::where('slug', '=', 'odkurzanie')->first()->id
+
+    ]);
+
+    DB::table('packages_services')->insert([
+
+      'package_id' => Package::where('slug', '=', 'srodek')->first()->id,
+      'service_id' => Service::where('slug', '=', 'szyby')->first()->id
+
+    ]);
+
+    DB::table('packages_services')->insert([
+
+      'package_id' => Package::where('slug', '=', 'srodek')->first()->id,
+      'service_id' => Service::where('slug', '=', 'plastiki')->first()->id
+
+    ]);
+
+    // KOMPLET
+
+    // dziedziczy z: mycie wewnetrzne
 
     DB::table('packages_services')->insert([
 
@@ -25,25 +50,9 @@ class PackageServiceSeeder extends Seeder
 
     ]);
 
-    DB::table('packages_services')->insert([
+    // PRZYGOTOWYWANIE AUTA DO SPRZEDAZY
 
-      'package_id' => Package::where('slug', '=', 'komplet')->first()->id,
-      'service_id' => Service::where('slug', '=', 'odkurzanie')->first()->id
-
-    ]);
-
-    DB::table('packages_services')->insert([
-
-      'package_id' => Package::where('slug', '=', 'komplet')->first()->id,
-      'service_id' => Service::where('slug', '=', 'szyby')->first()->id
-
-    ]);
-
-    DB::table('packages_services')->insert([
-
-      'package_id' => Package::where('slug', '=', 'komplet')->first()->id,
-      'service_id' => Service::where('slug', '=', 'plastiki')->first()->id
-
-    ]);
+    // brak: uslug stalych
+    // dziedziczy z: kompleksowego
   }
 }

@@ -17,7 +17,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'zewnetrzne',
       'category_id' => 1, // mycie zewnetrzne
       'name' => 'mycie zewnętrzne',
-      'description' => '+ (na życzenie, w cenie) hydrowosk\r\n+ (na życzenie, w cenie) czyszczenie przednich dywaników',
+      'description' => '+ (na życzenie, w cenie) hydrowosk<br />+ (na życzenie, w cenie) czyszczenie przednich dywaników',
       'sort_order' => 10,
       'is_featured' => false
     ]);
@@ -26,7 +26,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'podwozie',
       'category_id' => 1, // mycie zewnetrzne
       'name' => 'mycie podwozia',
-      'description' => 'mycie podwozia przy pomocy myjki ciśnieniowej podłogowej, usuwanie soli z podwozia po zimie',
+      'description' => 'Mycie podwozia przy pomocy myjki ciśnieniowej podłogowej, usuwanie soli z podwozia po zimie.',
       'sort_order' => 20,
       'is_featured' => true
     ]);
@@ -35,7 +35,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'felgi',
       'category_id' => 1, // mycie zewnetrzne
       'name' => 'felgi: czyszczenie felg kwaśnym preparatem',
-      'description' => 'usuwanie trudnych zabrudzeń z felg, przykładowo od pyłu hamulcowego',
+      'description' => 'Usuwanie trudnych zabrudzeń z felg, przykładowo od pyłu hamulcowego.',
       'sort_order' => 30,
       'is_featured' => false
     ]);
@@ -44,7 +44,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'odkurzanie',
       'category_id' => 2, // mycie wewnętrzne
       'name' => 'odkurzanie wewnątrz',
-      'description' => 'dmuchanie szczelin powietrzem pod ciśnieniem, czyszczenie dywaników (mycie gumowych dywaników) oraz maty z bagażnika, odkurzanie foteli oraz podłogi',
+      'description' => 'Dmuchanie szczelin powietrzem pod ciśnieniem, czyszczenie dywaników (mycie gumowych dywaników) oraz maty z bagażnika, odkurzanie foteli oraz podłogi.',
       'sort_order' => 10,
       'is_featured' => false
     ]);
@@ -53,7 +53,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'szyby',
       'category_id' => 2, // mycie wewnętrzne
       'name' => 'mycie szyb',
-      'description' => 'mycie szyb od wewnątrz oraz usuwanie zacieków z zewnątrz, obejmuje także lusterka zewnętrzne i wewnętrzne',
+      'description' => 'Mycie szyb od wewnątrz oraz usuwanie zacieków z zewnątrz, obejmuje także lusterka zewnętrzne i wewnętrzne.',
       'sort_order' => 20,
       'is_featured' => false
     ]);
@@ -62,7 +62,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'plastiki',
       'category_id' => 2, // mycie wewnętrzne
       'name' => 'mycie plastików wewnętrznych',
-      'description' => 'ścieranie kurzy oraz zabrudzeń od butów i tłustych plam z powierzchni plastikowych (deska rozdzielcza, drzwi samochodu, klapa bagażnika i inne)',
+      'description' => 'Ścieranie kurzu oraz zabrudzeń od butów i tłustych plam z powierzchni plastikowych (deska rozdzielcza, drzwi samochodu, klapa bagażnika i inne).',
       'sort_order' => 30,
       'is_featured' => false
     ]);
@@ -71,7 +71,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'pranie',
       'category_id' => 2, // mycie wewnętrzne
       'name' => 'pranie foteli materiałowych',
-      'description' => 'bezpośrednia aplikacja chemii, szorowanie ciężkich zabrudzeń, mycie ciśnieniowe, płukanie oraz wyciąganie wody i suszenie',
+      'description' => 'Bezpośrednia aplikacja chemii, szorowanie ciężkich zabrudzeń, mycie wodą pod ciśnieniem, płukanie oraz wyciąganie wody i suszenie na słońcu lub z użyciem ogrzewania.<br /><br /><b>Cena uwzględnia pranie 5 foteli: siedziska, oparcia, zagłówki, boki i tyły.</b> Zwracamy szczególną uwagę na usuwanie nieestetycznych plam.',
       'sort_order' => 40,
       'is_featured' => false
     ]);
@@ -80,7 +80,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'opony',
       'category_id' => 3, // kosmetyka zewnętrzna
       'name' => 'impregnacja opon',
-      'description' => 'opony impregnowane są preparatem natłuszczająco-nabłyszczającym',
+      'description' => 'Opony impregnowane są preparatem natłuszczająco-nabłyszczającym.',
       'sort_order' => 10,
       'is_featured' => false
     ]);
@@ -89,7 +89,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'plastiki_zewnetrzne',
       'category_id' => 3, // kosmetyka zewnętrzna
       'name' => 'impregnacja plastików zewnętrznych',
-      'description' => 'ciemnoszare/czarne elementy plastikowe (przykładowo: niepolakierowane części zderzaka) impregnowane są preparatem natłuszczająco-nabłyszczającym',
+      'description' => 'Ciemnoszare/czarne elementy plastikowe (przykładowo: niepolakierowane części zderzaka) impregnowane są preparatem natłuszczająco-nabłyszczającym.',
       'sort_order' => 20,
       'is_featured' => false
     ]);
@@ -98,7 +98,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'twardy_wosk',
       'category_id' => 3, // kosmetyka zewnętrzna
       'name' => 'twardy wosk: nakładanie twardego wosku na lakier',
-      'description' => 'powłoka konserwująca lakier, zabezpiecza na czas ok. 6 miesięcy',
+      'description' => 'Powłoka konserwująca lakier, zabezpiecza na czas ok. 6 miesięcy.<br /><br /><b>Konserwacja twardym woskiem dotyczy całej powierzchni lakieru. Oferujemy także aplikację wybiórczą.</b>',
       'sort_order' => 30,
       'is_featured' => false
     ]);
@@ -107,8 +107,17 @@ class ServiceSeeder extends Seeder
       'slug' => 'polerowanie',
       'category_id' => 3, // kosmetyka zewnętrzna
       'name' => 'polerowanie lakieru',
-      'description' => 'usuwanie niedoskonałości lakieru wynikającego z uszkodzeń mechanicznych lub organicznych (od owadów, od żywicy) oraz wypełnianie głębokich zarysowań',
+      'description' => 'Usuwanie niedoskonałości lakieru wynikającego z uszkodzeń mechanicznych lub organicznych (od owadów, od żywicy) oraz wypełnianie głębokich zarysowań.<br /><br /><b>Polerowanie dotyczy całej powierzchni lakieru. Oferujemy także polerowanie miejscowe, wybiórcze (przykładowo: małe zarysowanie na klapie bagażnika).</b>',
       'sort_order' => 40,
+      'is_featured' => true
+    ]);
+
+    DB::table('services')->insert([
+      'slug' => 'naklejki',
+      'category_id' => 3, // kosmetyka zewnętrzna
+      'name' => 'usuwanie naklejek',
+      'description' => 'Usuwanie naklejek mało- oraz wielkopowierzchniowych, zmywanie pozostałości kleju oraz polerowanie śladów po naklejkach na lakierze.<br /><br /><b>Cena uzależniona jest również od rodzaju użytego kleju.</b>',
+      'sort_order' => 50,
       'is_featured' => true
     ]);
 
@@ -116,7 +125,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'impregnacja_skor',
       'category_id' => 4, // kosmetyka wewnętrzna
       'name' => 'impregnacja skór',
-      'description' => 'umycie z zabrudzeń oraz aplikowanie preparatu konserwacyjnego na elementy skórzane siedzeń oraz drzwi od wewnątrz',
+      'description' => 'Umycie z zabrudzeń oraz aplikowanie preparatu konserwacyjnego na elementy skórzane siedzeń oraz drzwi od wewnątrz.<br /><br /><b>Podana cena dotyczy konserwacji 5 stanowisk z siedzeniami.</b>',
       'sort_order' => 10,
       'is_featured' => false
     ]);
@@ -125,7 +134,7 @@ class ServiceSeeder extends Seeder
       'slug' => 'zapach',
       'category_id' => 4, // kosmetyka wewnętrzna
       'name' => 'perfumowanie kabiny',
-      'description' => 'aplikowanie preparatu zapachowego na podłogę lub dywaniki materiałowe przy siedzeniach',
+      'description' => 'Aplikowanie preparatu zapachowego na podłogę lub dywaniki materiałowe przy siedzeniach.',
       'sort_order' => 20,
       'is_featured' => false
     ]);
